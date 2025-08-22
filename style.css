@@ -1,0 +1,70 @@
+.cardcontainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    
+}
+.card1{
+    background-color: antiquewhite;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.card1);
+    width: 250px;
+    text-align: left;
+    justify-content: space-around;
+    align-content: space-around;
+}
+.price{
+    font-size: xx-large
+}
+.card2{
+    background-color: burlywood;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.card1);
+    width: 250px;
+    text-align: left;
+    justify-content: space-around;
+    align-content: space-around;
+}
+.card3{
+    background-color:antiquewhite;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.card1);
+    width: 250px;
+    text-align: left;
+    justify-content: space-around;
+    align-content: space-around;
+}
+.button1{
+    position: relative;
+    left: 60px;
+    background-color: burlywood;
+    border-radius: 20px;
+}
+.button2{
+     position: relative;
+    left: 60px;
+    background-color: antiquewhite;
+    border-radius: 20px;
+}
+.button3{
+     position: relative;
+    left: 60px;
+    background-color: burlywood;
+    border-radius: 20px;
+}
+.body{
+    background-color: #ddd;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    margin: 0;
+}
